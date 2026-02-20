@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    font-family: Arial, sans-serif;
+}
+
+#maincontent {
+    object-fit: cover;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr 1fr;
+    grid-template-areas:
+        "header header header header"
+        "navigation content content content"
+        "navigation content content content"
+        "footer footer footer footer";
+}
+
+/* ===== header ===== */
+#header {
+    grid-area: header;
+    background-color: #2563eb;
+    color: white;
+    padding: 20px;
+    position: relative;
+    text-align: center;
+    border: 3px solid #1d4ed8;
+}
+
+#header img {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #1d4ed8;
+}
+
+/* ===== navigation ===== */
+#navigation {
+    grid-area: navigation;
+    background-color: #1e3a8a;
+    text-align: center;
+    padding: 30px 10px;
+    border: 3px solid #1d4ed8;
+}
+
+#navigation div {
+    margin: 30px 0;
+}
+
+#navigation a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#navigation a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* ===== content ===== */
+#content {
+    grid-area: content;
+    background-color: wheat;
+    border: 3px solid #1d4ed8;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+/* ===== footer ===== */
+#footer {
+    grid-area: footer;
+    background-color: #2563eb;
+    color: white;
+    border: 3px solid #1d4ed8;
+}
+
+#footer_content a {
+    color: white;
+}
+
+/* ===== register box ===== */
+#register-box {
+    background-color: white;
+    border: 6px inset #2563eb;
+}
+
+#register-box h2 {
+    color: #2563eb;
+}
+
+#register-box input {
+    border: 2px solid #2563eb;
+}
+
+#register-box input:focus {
+    border-color: #1d4ed8;
+}
+
+#register-box button {
+    background-color: #2563eb;
+}
+
+#register-box button:hover {
+    background-color: #1d4ed8;
+}
+
+#register-box a {
+    color: #2563eb;
+}
+
+/* ===== output box ===== */
+#output-box {
+    border: 6px inset #2563eb;
+}
+
+#output-box h2 {
+    color: #2563eb;
+}
+
+/* ===== login box ===== */
+#login-box {
+    border: 6px inset #2563eb;
+}
+
+#login-box h2 {
+    color: #2563eb;
+}
+
+#login-box input {
+    border: 2px solid #2563eb;
+}
+
+#login-box input:focus {
+    border-color: #1d4ed8;
+}
+
+#login-box button {
+    background-color: #2563eb;
+}
+
+#login-box button:hover {
+    background-color: #1d4ed8;
+}
+
+#login-box a {
+    color: #2563eb;
+}
+
+/* ===== history button ===== */
+#history-box button {
+    background-color: #2563eb;
+}
+
+#history-box button:hover {
+    background-color: #1d4ed8;
+}
+
